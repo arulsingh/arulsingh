@@ -2,79 +2,116 @@
 
 # Arul Singh
 
-**MSc Financial Technology, Warwick Business School**<br>
-BTech Materials Engineering, IIT Gandhinagar
+**MSc Financial Technology | Warwick Business School**
 
-Machine learning · Financial data · Computational modelling
+Quantitative Finance · Machine Learning · Computational Modelling
 
-[![Email](https://img.shields.io/badge/Email-arulsingh.23%40gmail.com-1f3a5f?style=flat-square)](mailto:arulsingh.23@gmail.com)
+[Email](mailto:arulsingh.23@gmail.com) · [LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](YOUR_GITHUB_URL)
 
 </div>
 
-> 🎯 **Seeking internships and graduate roles in AI/ML, data, quantitative finance and fintech.**
+---
+
+## About
+
+Materials Engineering graduate from IIT Gandhinagar, currently pursuing an MSc in Financial Technology at Warwick Business School.
+
+Interested in the intersection of **quantitative finance, mathematical modelling, computational methods and artificial intelligence**. Particularly interested in stochastic processes, Monte Carlo methods, financial machine learning, deep learning and natural language processing.
+
+My background combines engineering fundamentals, computational modelling and applied machine learning research, with an interest in developing rigorous, data-driven solutions to problems in financial markets.
+
+**Research interests:** Quantitative Research · Stochastic Modelling · Monte Carlo Simulation · Financial Engineering · Financial ML · Deep Learning · NLP
 
 ---
 
-## Selected Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## Selected Projects & Research
 
 ### Financial Sentiment Classification
-<sub>Universidade Federal de Goiás · May – Jul 2025</sub>
+*Research Intern · Universidade Federal de Goiás · May – July 2025*
 
-Analysed 39,000+ records of Brazilian financial YouTube discourse, built a labelling pipeline using manual and weak labels, and fine-tuned BERT in PyTorch for Portuguese sentiment classification.
+- Analysed 39,000+ records of Brazilian financial YouTube discourse.
+- Developed a sentiment labelling pipeline combining manual annotation and weak supervision.
+- Fine-tuned BERT-based models using PyTorch for Portuguese financial sentiment classification.
+- Explored the relationship between financial discourse, consumer behaviour and sentiment.
 
-</td>
-<td width="50%" valign="top">
+### Agent-Based Wealth Exchange Model
+*Wolfram Summer School · June – July 2025*
 
-### Agent-Based Wealth Exchange
-<sub>Wolfram Summer School · Jun – Jul 2025</sub>
+- Implemented agent-based wealth exchange simulations using Fixed and Affine Wealth models.
+- Explored credit–debt dynamics, systemic bias and emergent wealth distributions.
+- Analysed wealth inequality using Gini coefficients and Lorenz curves.
+- Investigated how interaction rules and model assumptions influence emergent economic behaviour.
 
-Simulated Fixed and Affine Wealth models with credit–debt dynamics and systemic bias, measuring emergent inequality with Gini indices and Lorenz curves.
+### Wint Wealth – Strategic Advisory Project
+*IIT Gandhinagar · November 2025*
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Wint Wealth Strategic Advisory
-<sub>Course project, IIT Gandhinagar · Nov 2025</sub>
-
-Sized a ₹1.67 lakh crore wealth-advisory opportunity in India and proposed a hybrid AI–human model and roadmap after engaging the company's co-founder.
-
-</td>
-<td width="50%" valign="top">
+- Evaluated a ₹1.67 lakh crore wealth advisory market opportunity in India.
+- Developed a hybrid AI–human advisory model and strategic implementation roadmap.
+- Engaged with the company's co-founder to understand business positioning and growth opportunities.
 
 ### Human Activity Recognition
-<sub>IIT Gandhinagar · Aug 2024</sub>
+*IIT Gandhinagar · August 2024*
 
-Classified six activities in the UCI-HAR time-series dataset using TSFEL features and principal component analysis.
+- Worked with the UCI Human Activity Recognition dataset to classify six human activities.
+- Extracted time-series features using TSFEL.
+- Applied Principal Component Analysis (PCA) for dimensionality reduction and feature analysis.
 
-</td>
-</tr>
-</table>
+---
 
-## Skills
+## Technical Skills
 
-**Programming**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Wolfram Language](https://img.shields.io/badge/Wolfram_Language-DD1100?style=flat-square) ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
+**Programming & Scientific Computing**
 
-**Data and ML**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-444444?style=flat-square&logo=huggingface&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![TSFEL](https://img.shields.io/badge/TSFEL-555555?style=flat-square) ![PINNs](https://img.shields.io/badge/PINNs-555555?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
+![Wolfram](https://img.shields.io/badge/Wolfram_Language-DD1100?style=flat-square)
 
-**Tools**<br>
-![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Machine Learning & Data Science**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+**Tools & Development**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+---
 
 ## Education
 
-- **MSc Financial Technology**, Warwick Business School · Sept 2026 – Present
-- **BTech Materials Engineering**, IIT Gandhinagar · Oct 2022 – June 2026
-- **Coursework:** Machine Learning, Data Structures and Algorithms, Probability and Statistics, Numerical Methods, Economics
+**University of Warwick – Warwick Business School**  
+MSc Financial Technology | September 2026 – September 2027 (Expected)
 
-## Additional
+**Indian Institute of Technology Gandhinagar**  
+BTech Materials Engineering | October 2022 – June 2026
 
-- **Finlatics:** Financial markets (2024) and investment banking (2023–24) experience programmes
-- **Motorsports Club, IIT Gandhinagar:** Co-led the club's revival, including procurement and finance
-- **Interests:** Formula 1 aerodynamics, suspension design and regulations
+Relevant academic interests: Probability and Statistics, Numerical Methods, Machine Learning, Financial Engineering, Computational Modelling and Data Structures & Algorithms.
+
+---
+
+## Leadership & Additional Experience
+
+**Motorsports Club – IIT Gandhinagar**
+
+- Contributed to reviving and developing the institute's motorsports club.
+- Involved in procurement, vendor negotiations and financial coordination.
+- Worked across technical and organisational aspects of student motorsports activities.
+
+**Finlatics – Financial Markets & Investment Banking**
+
+- Participated in financial markets and investment banking experience programmes.
+- Gained exposure to portfolio management and financial market analysis.
+
+---
+
+## Interests
+
+Quantitative Finance · Stochastic Calculus · Monte Carlo Methods · Financial Engineering · Machine Learning · Deep Learning · Natural Language Processing · Computational Physics · Formula 1
